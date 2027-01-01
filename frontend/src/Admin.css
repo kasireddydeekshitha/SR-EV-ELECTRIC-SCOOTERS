@@ -698,22 +698,3 @@
     min-width: 650px;
   }
 }
-/* White username and password input fields */
-.login-card input {
-  background-color: #ffffff !important;
-  color: #1a1a1a !important;
-  border: 1px solid #d9d9d9;
-  border-radius: 8px;
-}
-
-.login-card input::placeholder {
-  color: #888888;
-  opacity: 1;
-}
-
-.login-card input:focus {
-  background-color: #ffffff !important;
-  border-color: #16834a;
-  outline: none;
-  box-shadow: 0 0 0 3px rgba(22, 131, 74, 0.12);
-}
